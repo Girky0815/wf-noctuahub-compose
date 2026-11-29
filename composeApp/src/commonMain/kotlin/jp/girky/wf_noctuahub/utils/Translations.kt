@@ -81,6 +81,8 @@ object Translations {
   "UmbraFormaBlueprint" to "Umbra フォーマ設計図",
   "RivenIdentifier" to "ベール Riven サイファー",
   "RoadToTauEventResource" to "ムーンフレッシュ",
+  "WeaponUtilityUnlocker" to "武器エクシラスアダプター",
+  "UtilityUnlocker" to "Warframe エクシラスアダプター"
   )
 
   // 敵勢力の日本語訳
@@ -661,6 +663,8 @@ object Translations {
   "SeasonDailyWholeArsenal" to Pair("アーセナル全開", "10秒以内にプライマリ武器，セカンダリ武器，近接武器それぞれで敵を倒す"),
   "SeasonDailyDeploySpecter" to Pair("ドッペルゲンガー", "ギアメニューからスペクターを展開する(設計図は救出ミッション等で入手可能)"),
   "SeasonDailyDonateLeverian" to Pair("パトロン", "任意のレベリアンにクレジットを寄付する(Dante レベリアンは寄付箱がないので除外)"),
+  "SeasonDailyToppingOffTheTank" to Pair("常時補給", "発掘ミッションの掘削機のバッテリーを切らさずに防衛する"),
+  "SeasonDailyBuildersTouch" to Pair("職人の技", "ファウンドリで任意のアイテムを取得する"),
 
   // ウィークリー (末尾の数字は関数側で動的に抽出するためキーからは除外)
   "SeasonWeeklyPermanentCompleteMissions" to Pair("ミッション完了", "ミッションを15回完了する"),
@@ -699,6 +703,7 @@ object Translations {
   "SeasonWeeklyCompleteSortie" to Pair("ソーティスペシャリスト", "ソーティを1回通しでクリアする"),
   "SeasonWeeklyToAshes" to Pair("灰へ", "アルケインを分解しヴォスフォルを得る(要クリア: 壁の中の囁きクエスト)"),
   "SeasonWeeklyHorsingAround" to Pair("馬々騒ぎ", "ケイスで 1,500m 飛行する"),
+  "SeasonWeeklyBeastSlayer" to Pair("獣殺し", "デュヴィリでオロワームを倒す"),
 
   // エリートウィークリー
   "SeasonWeeklyEliteCompleteMission" to Pair("完璧な", "ミッションを1回完了する"),
@@ -798,7 +803,7 @@ object Translations {
     "StatusChancePerAmmoSpent" to Pair("累積カートリッジ", "リロードするまで、ショットごとに状態異常確率が1%増加する。"),
     "RefundBulletOnStatusProc" to Pair("フリーショット", "状態異常を引き起こすと、10%の確率で起こした状態異常の弾丸をマガジンに充填する。"),
     "GuidingMissilesChance" to Pair("トリックショット", "弾がヒットする度に、追尾弾を発射する確率が10%増加する。発砲する度に追尾弾確率は5%低下する。"),
-    "MagneticMenace" to Pair("磁気の脅威", "アビリティを5回使うたびに前方50m以内の敵は磁気状態異常を受ける。"),
+    "MagnitizeWithinRangeEveryXCasts" to Pair("磁気の脅威", "アビリティを5回使うたびに前方50m以内の敵は磁気状態異常を受ける。"),
     "SharedFreeAbilityEveryXCasts" to Pair("分け合いは大事", "アビリティを10回発動するたびに、自身と味方が次に発動するアビリティのコストを0にする。"),
     "PowerStrengthAndEfficiencyPerEnergySpent" to Pair("圧倒的な力", "アビリティ発動時、アビリティの規定消費エネルギー単位ごとに、5秒間アビリティ威力が2%増加し、アビリティ効率が1%悪化する。上限：アビリティ威力 +150%、効率 -75%。"),
     "ForceOfAttraction" to Pair("引力", "磁気状態異常は、スタック毎1m範囲で周辺の敵を引き寄せる。"),
